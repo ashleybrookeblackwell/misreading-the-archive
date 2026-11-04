@@ -1,9 +1,10 @@
 # Misreading the Archive
 
-This project develops a reproducible pipeline to evaluate how OCR errors in digitized historical records propagate into named-entity extraction and historical relationship reconstruction.
+An archival record can be physically preserved yet computationally obscured when errors in its machine-readable representation interfere with the discovery of historically significant information. This is one of the areas which prompted the project's creation. 
 
-Initial corpus selection and the integration of [NARA](#nara-api) are underway via the `src/nara_client.py` script. The metadata schema 
-follows the profile listed on [Data.gov](#nara-datagov).
+Utilizing [NARA](#nara-api), this project will ultimately offer a reproducible pipeline for the evaluation of OCR errors in digitized historical records and how these errors can propagate into named-entity extraction and historical relationship reconstruction. 
+
+The metadata schema will follow the profile listed on [Data.gov](#nara-datagov).
 
 ## Research Questions
 
