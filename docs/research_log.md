@@ -45,3 +45,9 @@ and a WER of 6.0703% (19 word edits). Results are treated as Candidate 001
 observations only. Subsequent analysis will examine whether OCR errors
 disproportionately affect historically meaningful entities and relationships.
 
+2026-10-29 — Historical-impact coding rubric calibrated using the first five Candidate 001 OCR error events and documented in `docs/historical_impact_codebook.md` before annotation of the remaining events. Codebook status: initial calibration; formal freeze pending classification and review of Events 6–15.
+
+2026-11-05 — Created
+`docs/candidate_001_historical_context.md` as a working historical-context and relationship map for Candidate 001. The document organizes the historical narrative, entities, and source-supported relationships to inform contextual OCR error annotation and future entity-and-relationship evaluation.
+
+Created after initial OCR examination; not treated as an independent pre-OCR reference or completed evaluation ground truth. Exact source-span verification remains pending.

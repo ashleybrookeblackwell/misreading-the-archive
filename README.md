@@ -28,7 +28,6 @@ Current Focus: [Candidate001](https://github.com/ashleybrookeblackwell/misreadin
 
 ```
 .
-├── misreading-the-archive/
 │   ├── data/
 │   │   ├── ground_truth/
 │   │   ├── processed/
@@ -37,6 +36,8 @@ Current Focus: [Candidate001](https://github.com/ashleybrookeblackwell/misreadin
 │   ├── docs/
 │   │   ├── corpus_notes.md
 │   │   ├── research_log.md
+│   │   ├── candidate_001_historical_context.md
+│   │   ├── historical_impact_codebook.md
 │   │   └── research_protocol.md
 │   ├── notebooks/
 │   │   ├── 00_nara_api_exploration.ipynb
@@ -52,6 +53,38 @@ Current Focus: [Candidate001](https://github.com/ashleybrookeblackwell/misreadin
 ├── .gitignore
 ├── README.md
 └── requirements.txt
+```
+
+## Research Workflow
+
+```mermaid
+flowchart TD
+    A["NARA archival image and provenance"]
+    B["Independent human transcription"]
+    C["Verify and lock reference"]
+    D["Retrieve and preserve raw NARA OCR"]
+    E["Protocol-defined alignment and normalization"]
+    F["CER / WER evaluation"]
+    G["Identify localized OCR error events"]
+    H["Historical-context interpretation"]
+    I["Historical-impact annotation"]
+    J["Verified entity-and-relationship reference"]
+    K["Run same NLP pipeline on reference and OCR"]
+    L["Compare results and analyze degradation"]
+
+    A --> B --> C
+    A --> D
+    C --> E
+    D --> E
+    E --> F --> G
+    C --> H
+    G --> I
+    H --> I
+    H -. "Evidence and verification" .-> J
+    C --> J
+    I --> K
+    J --> L
+    K --> L
 ```
 
 # References

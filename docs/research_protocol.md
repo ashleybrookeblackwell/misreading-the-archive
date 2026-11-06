@@ -162,6 +162,10 @@ For a document where available, comparisons may later include:
 
 The independent human reference will remain unchanged merely because an external transcription disagrees with it. Any genuine ambiguity discovered later will be documented transparently.
 
+Historical-impact annotation of localized OCR error events follows the
+versioned coding scheme maintained in `docs/historical_impact_codebook.md`.
+
+
 ## 6. Quantitative Normalization
 
 CER and WER calculations will use a reproducible evaluation version derived from the locked reference.
