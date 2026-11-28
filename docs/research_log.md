@@ -51,3 +51,11 @@ disproportionately affect historically meaningful entities and relationships.
 `docs/candidate_001_historical_context.md` as a working historical-context and relationship map for Candidate 001. The document organizes the historical narrative, entities, and source-supported relationships to inform contextual OCR error annotation and future entity-and-relationship evaluation.
 
 Created after initial OCR examination; not treated as an independent pre-OCR reference or completed evaluation ground truth. Exact source-span verification remains pending.
+
+2026-11-18 — Historical Impact Codebook v1.0 formally frozen following Candidate 001 calibration, first-pass annotation, and cross-event consistency review.
+
+The review examined Events 2/11, 7/10, 4/8, and 6/15. Clarifications concerning token fusion, historically meaningful expressions, and the distinction between recoverability and degradation were incorporated before the freeze.
+
+Candidate 001 served as the calibration document. The finalized coding definitions, calibration anchors, and cross-event audit are documented in `docs/historical_impact_codebook.md`.
+
+Subsequent candidate annotations will apply v1.0. Future substantive coding changes require documented, versioned amendments, including consideration of their implications for previously annotated material.
